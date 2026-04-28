@@ -1,0 +1,28 @@
+/* 1. Make the footer stay at the bottom of the SCREEN */
+.footer-fixed {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030; /* Stays above videos/images */
+  border-top: 1px solid #444;
+}
+
+/* 2. ADD THIS: This prevents the footer from covering your content */
+.main-content {
+  padding-bottom: 80px; /* This MUST be the same height as your footer */
+}
+
+/* 3. Keep the Navbar at the top */
+app-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+footer {
+  display: flex;
+  justify-content: center; /* Keeps them grouped in the middle */
+  gap: 200px; /* Adjust this value to push them further apart */
+  padding: 20px;
+  background-color: #1a1a1a;
+}

@@ -1,0 +1,77 @@
+/* Container to center everything on the screen */
+.wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: 70vh; /* Changed from 80vh to 70vh */
+  padding: 20px;
+}
+/* The actual white box for the login form */
+#formContent {
+  background: #fff;
+  padding: 30px;
+  width: 90%;
+  max-width: 450px;
+  position: relative;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 30px 60px 0 rgba(0, 0, 0, 0.3); /* Adds depth */
+}
+
+/* Style the input fields */
+input[type='email'],
+input[type='password'] {
+  background-color: #f6f6f6;
+  border: 2px solid #f6f6f6;
+  color: #0d0d0d;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 5px;
+  width: 85%;
+  border-radius: 5px;
+  transition: all 0.5s ease-in-out;
+}
+
+/* Style the Log In button */
+input[type='submit'] {
+  background-color: #56baed;
+  border: none;
+  color: white;
+  padding: 15px 80px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 13px;
+  box-shadow: 0 10px 30px 0 rgba(95, 186, 233, 0.4);
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px 0;
+}
+
+input[type='submit']:hover {
+  background-color: #39ace7;
+}
+
+/* Simple animations */
+.fadeInDown {
+  animation-name: fadeInDown;
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -100%, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}

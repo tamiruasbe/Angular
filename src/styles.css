@@ -1,0 +1,29 @@
+/* Reset browser defaults */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+/* The main container takes full screen height */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* The content area grows to push the footer down */
+.content-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer styling */
+.footer {
+  background-color: #212529; /* Dark background */
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  width: 100%;
+}
